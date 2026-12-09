@@ -96,7 +96,4 @@ npx serve .
 Then open the local URL printed in the terminal and navigate to `/web.html`.
 
 ---
-
-## Credits
-
-Created by **Fell Sdn Bhd**.
+.
